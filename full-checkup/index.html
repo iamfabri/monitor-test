@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full Monitor Checkup: 6 Tests in a Row | Monitor Test</title>
+  <meta name="description" content="Go through the six tests. On each one answer OK (key O) or Problem (key P); Backspace returns to the previous test. At the end, see what to adjust and copy the summary.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/full-checkup/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/full-checkup/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/checkup-completo/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/full-checkup/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Full Monitor Checkup: 6 Tests in a Row | Monitor Test">
+  <meta property="og:description" content="Go through the six tests. On each one answer OK (key O) or Problem (key P); Backspace returns to the previous test. At the end, see what to adjust and copy the summary.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/full-checkup/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Online Monitor Test","url":"https://iamfabri.com/monitor-test/full-checkup/","description":"Go through the six tests. On each one answer OK (key O) or Problem (key P); Backspace returns to the previous test. At the end, see what to adjust and copy the summary.","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":0}}</script>
+</head>
+<body class="page" data-root="../" data-test="checkup">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Light/Dark</button>
+        <a class="button" id="language" data-language="pt" href="../pt-br/checkup-completo/">Português</a>
+      </nav>
+    </header>
+    <h1>Full Monitor Checkup: 6 Tests in a Row</h1>
+    <p>Go through the six tests. On each one answer OK (key O) or Problem (key P); Backspace returns to the previous test. At the end, see what to adjust and copy the summary.</p>
+    <p class="actions"><button type="button" class="primary" data-start="full">Start in fullscreen</button> <button type="button" data-start="window">Start the test</button></p>
+    <section id="report" hidden>
+      <h2 tabindex="-1">Your summary</h2>
+      <pre id="summary"></pre>
+      <ul id="next"></ul>
+      <button type="button" id="copy" data-done="Copied">Copy summary</button>
+    </section>
+    <dl id="info" hidden>
+      <div><dt>Resolution</dt><dd id="resolution">-</dd></div>
+      <div><dt>Refresh rate (reported by the browser)</dt><dd id="refresh">-</dd></div>
+      <div><dt>Scale (with zoom)</dt><dd id="scale">-</dd></div>
+    </dl>
+    <p><a href="../">← All tests</a></p>
+    <script type="application/json" id="checkup">{"tests":[{"id":"pixels","name":"Dead pixels","look":"Solid colors. On each one, look for a dot that differs from the rest.","url":"../dead-pixel-test/#signs"},{"id":"ghosting","name":"Ghosting","look":"Follow Lira with your eyes and look for a trail.","url":"../ghosting-test/#signs"},{"id":"gradients","name":"Gradients","look":"Smooth ramps. Look for bands or color jumps.","url":"../gradient-test/#signs"},{"id":"levels","name":"Black and white levels","look":"Every square should be barely visible but distinct.","url":"../black-white-level-test/#signs"},{"id":"geometry","name":"Geometry","look":"Squares must be square and circles round, up to the edges.","url":"../geometry-test/#signs"},{"id":"text","name":"Text sharpness","look":"Small text should be crisp, without colored edges.","url":"../text-sharpness-test/#signs"}],"results":{"ok":"OK","problem":"Problem","skipped":"Not checked"}}</script>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+  <section id="stage" tabindex="-1" hidden>
+    <canvas id="screen" role="img" aria-label="Full Monitor Checkup: 6 Tests in a Row"></canvas>
+    <div id="bar">
+      <span id="status" aria-live="polite"></span>
+      <span id="look"></span>
+      <strong id="warning" role="alert" hidden></strong>
+      <span class="buttons">
+        <span class="buttons" data-group="pages">
+          <button type="button" data-action="previous" aria-label="Previous screen">‹</button>
+          <button type="button" data-action="next" aria-label="Next screen">›</button>
+        </span>
+        <span class="buttons" data-group="speed">
+          <span>Speed</span>
+          <button type="button" data-action="faster" aria-label="Faster">▲</button>
+          <button type="button" data-action="slower" aria-label="Slower">▼</button>
+        </span>
+        <button type="button" data-action="back" data-group="back">← Previous test</button>
+        <button type="button" class="primary" data-action="ok">OK (O)</button>
+        <button type="button" data-action="problem">Problem (P)</button>
+        <button type="button" data-action="fullscreen">Fullscreen</button>
+        <button type="button" data-action="close">Close</button>
+      </span>
+      <small id="keys"><span data-group="pages">◀ ▶ change screen</span><span data-group="speed">▲ ▼ speed</span><span data-group="back">Backspace previous test</span><span data-group="fullscreen">F fullscreen</span><span>H hide the bar</span><span>Esc close the test</span></small>
+    </div>
+  </section>
+  <script src="../motion.js"></script>
+  <script src="../stage.js"></script>
+  <script src="../summary.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

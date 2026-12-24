@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor Text Sharpness Test | Monitor Test</title>
+  <meta name="description" content="Small text should be crisp, without colored edges. Read the small lines at your normal distance, on the light and on the dark screen. Keep the browser zoom at 100%.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/text-sharpness-test/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/text-sharpness-test/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/teste-nitidez-texto/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/text-sharpness-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Monitor Text Sharpness Test | Monitor Test">
+  <meta property="og:description" content="Small text should be crisp, without colored edges. Read the small lines at your normal distance, on the light and on the dark screen. Keep the browser zoom at 100%.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/text-sharpness-test/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Why does text look blurry?","acceptedAnswer":{"@type":"Answer","text":"A resolution other than the native one is the most common cause."}}]}</script>
+</head>
+<body class="page model" data-root="../" data-test="text" data-name="Text sharpness">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Light/Dark</button>
+        <a class="button" id="language" data-language="pt" href="../pt-br/teste-nitidez-texto/">Português</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Monitor Text Sharpness Test</h1>
+        <p class="lead">Small text should be crisp, without colored edges.</p>
+        <p class="actions">
+          <button type="button" class="primary" data-start="full">▶ Start in fullscreen</button>
+          <button type="button" data-start="window">Start the test</button>
+        </p>
+      </div>
+      <figure class="preview" aria-label="Preview"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="160" height="100" fill="#fff"/><g fill="#000" font-family="system-ui, sans-serif"><text x="10" y="34" font-size="28" font-weight="700">Aa 0123</text><text x="10" y="60" font-size="16">quick brown fox</text><text x="10" y="82" font-size="11">jumps over the lazy dog</text></g></svg>
+      </figure>
+    </section>
+    <h2>How to do it</h2>
+    <ol class="steps">
+      <li>Set the browser zoom to 100%.</li>
+      <li>Start, in fullscreen if possible.</li>
+      <li>Read the smallest lines at your usual distance.</li>
+      <li>Check the dark and the colored screens.</li>
+    </ol>
+    <h2 id="signs">What to look for</h2>
+    <ul class="examples">
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Crisp letters"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#fff"/><g fill="#000" font-family="system-ui, sans-serif" ><text x="14" y="42" font-size="30" font-weight="700">Aa 0123</text><text x="14" y="68" font-size="15">quick brown fox</text></g></svg></div>
+        <small>Simulated example</small>
+        <strong>Crisp letters</strong>
+        <span>Good.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Blurry letters"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#fff"/><g fill="#000" font-family="system-ui, sans-serif" style="filter: blur(1.1px)"><text x="14" y="42" font-size="30" font-weight="700">Aa 0123</text><text x="14" y="68" font-size="15">quick brown fox</text></g></svg></div>
+        <small>Simulated example</small>
+        <strong>Blurry letters</strong>
+        <span>Check the native resolution and the system scale.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Colored edges or smeared colored text"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#fff"/><g fill="#e5243b" font-family="system-ui, sans-serif" transform="translate(-1.4 0)" opacity=".8"><text x="14" y="42" font-size="30" font-weight="700">Aa 0123</text><text x="14" y="68" font-size="15">quick brown fox</text></g><g fill="#1b50e0" font-family="system-ui, sans-serif" transform="translate(1.4 0)" opacity=".8"><text x="14" y="42" font-size="30" font-weight="700">Aa 0123</text><text x="14" y="68" font-size="15">quick brown fox</text></g><g fill="#000" font-family="system-ui, sans-serif" ><text x="14" y="42" font-size="30" font-weight="700">Aa 0123</text><text x="14" y="68" font-size="15">quick brown fox</text></g></svg></div>
+        <small>Simulated example</small>
+        <strong>Colored edges or smeared colored text</strong>
+        <span>Set the monitor's Sharpness to its default. If the colored screen smears or its thin stripes merge into one color, use RGB or 4:4:4 (on a TV, PC mode). ClearType does not change this test.</span>
+      </li>
+    </ul>
+    <section class="shortcuts">
+      <h2>Keyboard shortcuts</h2>
+      <ul class="keys">
+        <li><kbd>◀ ▶</kbd> change screen</li>
+        <li data-group="fullscreen"><kbd>F</kbd> fullscreen</li>
+        <li><kbd>H</kbd> hide the bar</li>
+        <li><kbd>Esc</kbd> close the test</li>
+      </ul>
+    </section>
+    <h2>Common questions</h2>
+    <details>
+      <summary>Why does text look blurry?</summary>
+      <p>A resolution other than the native one is the most common cause.</p>
+    </details>
+    <nav class="pager">
+      <a class="button" href="../geometry-test/">← Previous test: Geometry</a>
+      <a class="button" href="../">All tests</a>
+      <a class="button" href="../dead-pixel-test/">Next test: Dead pixels →</a>
+    </nav>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+  <section id="stage" tabindex="-1" hidden>
+    <canvas id="screen" role="img" aria-label="Monitor Text Sharpness Test"></canvas>
+    <div id="bar">
+      <span id="status" aria-live="polite"></span>
+      <span class="buttons">
+        <span class="buttons" data-group="pages">
+          <button type="button" data-action="previous" aria-label="Previous screen">‹</button>
+          <button type="button" data-action="next" aria-label="Next screen">›</button>
+        </span>
+        <button type="button" data-action="fullscreen">Fullscreen</button>
+        <button type="button" data-action="close">Close</button>
+      </span>
+      <small id="keys"><span data-group="pages">◀ ▶ change screen</span><span data-group="fullscreen">F fullscreen</span><span>H hide the bar</span><span>Esc close the test</span></small>
+    </div>
+  </section>
+  <script src="../motion.js"></script>
+  <script src="../stage.js"></script>
+  <script src="../summary.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

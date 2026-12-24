@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor Dead Pixel Test Online (Stuck Pixel Check) | Monitor Test</title>
+  <meta name="description" content="Solid colors. On each one, look for a dot that differs from the rest. Clean the screen first. Go fullscreen and switch colors with the arrows or by clicking, looking at the whole area, corners included.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/dead-pixel-test/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/dead-pixel-test/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/teste-pixel-morto/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/dead-pixel-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Monitor Dead Pixel Test Online (Stuck Pixel Check) | Monitor Test">
+  <meta property="og:description" content="Solid colors. On each one, look for a dot that differs from the rest. Clean the screen first. Go fullscreen and switch colors with the arrows or by clicking, looking at the whole area, corners included.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/dead-pixel-test/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can a dead pixel be fixed?","acceptedAnswer":{"@type":"Answer","text":"A truly dead pixel usually cannot. Check the maker's warranty rules on pixel defects."}},{"@type":"Question","name":"The corners glow on the black screen. Is that a dead pixel?","acceptedAnswer":{"@type":"Answer","text":"No. It is light leaking at the edges (backlight bleed) or panel glow, which changes with your viewing angle. Some of it is common on LCD screens. If it bothers you in normal use, check the warranty."}}]}</script>
+</head>
+<body class="page model" data-root="../" data-test="pixels" data-name="Dead pixels">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Light/Dark</button>
+        <a class="button" id="language" data-language="pt" href="../pt-br/teste-pixel-morto/">Português</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Monitor Dead Pixel Test Online (Stuck Pixel Check)</h1>
+        <p class="lead">Solid colors. On each one, look for a dot that differs from the rest.</p>
+        <p class="actions">
+          <button type="button" class="primary" data-start="full">▶ Start in fullscreen</button>
+          <button type="button" data-start="window">Start the test</button>
+        </p>
+      </div>
+      <figure class="preview" aria-label="Preview"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="27" height="100" fill="#000"/><rect x="26.7" y="0" width="27" height="100" fill="#fff"/><rect x="53.4" y="0" width="27" height="100" fill="#f00"/><rect x="80.1" y="0" width="27" height="100" fill="#0f0"/><rect x="106.8" y="0" width="27" height="100" fill="#00f"/><rect x="133.5" y="0" width="27" height="100" fill="#808080"/></svg>
+      </figure>
+    </section>
+    <h2>How to do it</h2>
+    <ol class="steps">
+      <li>Wipe the screen.</li>
+      <li>Start, in fullscreen if possible.</li>
+      <li>Switch colors with the arrows or by clicking.</li>
+      <li>Scan the whole area, corners included.</li>
+    </ol>
+    <h2 id="signs">What to look for</h2>
+    <ul class="examples">
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: A dot that stays black on every color"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#d92d2d"/><rect x="77" y="42" width="6" height="6" fill="#000"/></svg></div>
+        <small>Simulated example</small>
+        <strong>A dot that stays black on every color</strong>
+        <span>Dead pixel.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: A dot lit on the black screen"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#000"/><rect x="77" y="42" width="6" height="6" fill="#35ff5a"/></svg></div>
+        <small>Simulated example</small>
+        <strong>A dot lit on the black screen</strong>
+        <span>Pixel stuck in one color. It sometimes comes back.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: A dot that shows only on some colors"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#fff"/><rect x="77" y="42" width="6" height="6" fill="#00ffff"/></svg></div>
+        <small>Simulated example</small>
+        <strong>A dot that shows only on some colors</strong>
+        <span>One subpixel failed. If red is dead, the dot is black on red, cyan on white and invisible on green and blue.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Nothing different"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="160" height="90" fill="#d92d2d"/></svg></div>
+        <small>Simulated example</small>
+        <strong>Nothing different</strong>
+        <span>No visible pixel defect.</span>
+      </li>
+    </ul>
+    <section class="shortcuts">
+      <h2>Keyboard shortcuts</h2>
+      <ul class="keys">
+        <li><kbd>◀ ▶</kbd> change screen</li>
+        <li data-group="fullscreen"><kbd>F</kbd> fullscreen</li>
+        <li><kbd>H</kbd> hide the bar</li>
+        <li><kbd>Esc</kbd> close the test</li>
+      </ul>
+    </section>
+    <h2>Common questions</h2>
+    <details>
+      <summary>Can a dead pixel be fixed?</summary>
+      <p>A truly dead pixel usually cannot. Check the maker's warranty rules on pixel defects.</p>
+    </details>
+    <details>
+      <summary>The corners glow on the black screen. Is that a dead pixel?</summary>
+      <p>No. It is light leaking at the edges (backlight bleed) or panel glow, which changes with your viewing angle. Some of it is common on LCD screens. If it bothers you in normal use, check the warranty.</p>
+    </details>
+    <nav class="pager">
+      <a class="button" href="../text-sharpness-test/">← Previous test: Text sharpness</a>
+      <a class="button" href="../">All tests</a>
+      <a class="button" href="../ghosting-test/">Next test: Ghosting →</a>
+    </nav>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+  <section id="stage" tabindex="-1" hidden>
+    <canvas id="screen" role="img" aria-label="Monitor Dead Pixel Test Online (Stuck Pixel Check)"></canvas>
+    <div id="bar">
+      <span id="status" aria-live="polite"></span>
+      <span class="buttons">
+        <span class="buttons" data-group="pages">
+          <button type="button" data-action="previous" aria-label="Previous screen">‹</button>
+          <button type="button" data-action="next" aria-label="Next screen">›</button>
+        </span>
+        <button type="button" data-action="fullscreen">Fullscreen</button>
+        <button type="button" data-action="close">Close</button>
+      </span>
+      <small id="keys"><span data-group="pages">◀ ▶ change screen</span><span data-group="fullscreen">F fullscreen</span><span>H hide the bar</span><span>Esc close the test</span></small>
+    </div>
+  </section>
+  <script src="../motion.js"></script>
+  <script src="../stage.js"></script>
+  <script src="../summary.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

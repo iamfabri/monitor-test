@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor Test Online: Screen Test, Dead Pixel and Ghost Test</title>
+  <meta name="description" content="Free online monitor test and screen test: dead pixel test, ghost test (ghosting and overdrive), color gradient, black and white levels, geometry and text sharpness. No installation.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Monitor Test Online: Screen Test, Dead Pixel and Ghost Test">
+  <meta property="og:description" content="Free online monitor test and screen test: dead pixel test, ghost test (ghosting and overdrive), color gradient, black and white levels, geometry and text sharpness. No installation.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Online Monitor Test","url":"https://iamfabri.com/monitor-test/","description":"Free online monitor test and screen test: dead pixel test, ghost test (ghosting and overdrive), color gradient, black and white levels, geometry and text sharpness. No installation.","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":0}}</script>
+</head>
+<body class="home" data-root="./">
+  <main id="menu">
+    <header>
+      <a class="brand" href="./">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Light/Dark</button>
+        <a class="button" id="language" data-language="pt" href="./pt-br/">Português</a>
+      </nav>
+    </header>
+    <h1>Online Monitor Test</h1>
+    <p>Test your monitor or laptop screen online: pick a test, read what to look for and start. Free, no installation.</p>
+    <p class="actions"><a class="button primary" href="full-checkup/">▶ Run the full checkup</a></p>
+    <dl id="info">
+      <div><dt>Resolution</dt><dd id="resolution" aria-live="polite">-</dd><dd><button type="button" id="measure" hidden>Measure</button> <small id="measure-message" role="status"></small></dd></div>
+      <div><dt>Refresh rate</dt><dd id="refresh">-</dd></div>
+      <div><dt>Scale (with zoom)</dt><dd id="scale">-</dd></div>
+    </dl>
+    <p class="note">Values reported by your browser. Some browsers hide the resolution: press Measure and the screen goes fullscreen for a moment. Browser zoom changes these values: keep it at 100%.<br>With more than one monitor, the refresh rate shown may be another screen's. Check it in your system settings.</p>
+    <ul id="tests">
+      <li><a href="dead-pixel-test/"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="27" height="100" fill="#000"/><rect x="26.7" y="0" width="27" height="100" fill="#fff"/><rect x="53.4" y="0" width="27" height="100" fill="#f00"/><rect x="80.1" y="0" width="27" height="100" fill="#0f0"/><rect x="106.8" y="0" width="27" height="100" fill="#00f"/><rect x="133.5" y="0" width="27" height="100" fill="#808080"/></svg><strong>Dead pixels</strong><span>Dead or stuck dots</span></a></li>
+      <li><a href="ghosting-test/"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="160" height="100" fill="#808080"/><image href="./assets/lira-thumb.webp" x="-2" y="8" width="84" height="84" opacity="0.18"/><image href="./assets/lira-thumb.webp" x="22" y="8" width="84" height="84" opacity="0.35"/><image href="./assets/lira-thumb.webp" x="48" y="8" width="84" height="84" opacity="0.6"/><image href="./assets/lira-thumb.webp" x="76" y="8" width="84" height="84" opacity="1"/></svg><strong>Ghosting</strong><span>Trails and Overdrive</span></a></li>
+      <li><a href="gradient-test/"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="ramp"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="160" height="100" fill="url(#ramp)"/></svg><strong>Gradients</strong><span>Color bands</span></a></li>
+      <li><a href="black-white-level-test/"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="160" height="100" fill="#000"/><rect x="6" y="41" width="15" height="18" fill="rgb(18,18,18)"/><rect x="25" y="41" width="15" height="18" fill="rgb(24,24,24)"/><rect x="44" y="41" width="15" height="18" fill="rgb(30,30,30)"/><rect x="63" y="41" width="15" height="18" fill="rgb(38,38,38)"/><rect x="82" y="41" width="15" height="18" fill="rgb(48,48,48)"/><rect x="101" y="41" width="15" height="18" fill="rgb(60,60,60)"/><rect x="120" y="41" width="15" height="18" fill="rgb(76,76,76)"/><rect x="139" y="41" width="15" height="18" fill="rgb(96,96,96)"/></svg><strong>Black and white levels</strong><span>Detail in shadows</span></a></li>
+      <li><a href="geometry-test/"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="160" height="100" fill="#000"/><g stroke="#fff" stroke-width=".7"><path d="M16 0V100"/><path d="M32 0V100"/><path d="M48 0V100"/><path d="M64 0V100"/><path d="M80 0V100"/><path d="M96 0V100"/><path d="M112 0V100"/><path d="M128 0V100"/><path d="M144 0V100"/><path d="M0 18H160"/><path d="M0 34H160"/><path d="M0 50H160"/><path d="M0 66H160"/><path d="M0 82H160"/></g><circle cx="80" cy="50" r="40" fill="none" stroke="#3ddc97" stroke-width="2.5"/></svg><strong>Geometry</strong><span>Distortion</span></a></li>
+      <li><a href="text-sharpness-test/"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="160" height="100" fill="#fff"/><g fill="#000" font-family="system-ui, sans-serif"><text x="10" y="34" font-size="28" font-weight="700">Aa 0123</text><text x="10" y="60" font-size="16">quick brown fox</text><text x="10" y="82" font-size="11">jumps over the lazy dog</text></g></svg><strong>Text sharpness</strong><span>Small letters</span></a></li>
+    </ul>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="./privacy/">Privacy policy</a></footer>
+  </main>
+  <script src="./motion.js"></script>
+  <script src="./stage.js"></script>
+  <script src="./summary.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitor Geometry and Aspect Ratio Test | Monitor Test</title>
+  <meta name="description" content="Squares must be square and circles round, up to the edges. Go fullscreen and check the grid, the circle and the green border.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/geometry-test/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/geometry-test/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/teste-geometria/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/geometry-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Monitor Geometry and Aspect Ratio Test | Monitor Test">
+  <meta property="og:description" content="Squares must be square and circles round, up to the edges. Go fullscreen and check the grid, the circle and the green border.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/geometry-test/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Why is my image stretched?","acceptedAnswer":{"@type":"Answer","text":"Usually the resolution is not the native one of the panel."}}]}</script>
+</head>
+<body class="page model" data-root="../" data-test="geometry" data-name="Geometry">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Light/Dark</button>
+        <a class="button" id="language" data-language="pt" href="../pt-br/teste-geometria/">Português</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Monitor Geometry and Aspect Ratio Test</h1>
+        <p class="lead">Squares must be square and circles round, up to the edges.</p>
+        <p class="actions">
+          <button type="button" class="primary" data-start="full">▶ Start in fullscreen</button>
+          <button type="button" data-start="window">Start the test</button>
+        </p>
+      </div>
+      <figure class="preview" aria-label="Preview"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="0" y="0" width="160" height="100" fill="#000"/><g stroke="#fff" stroke-width=".7"><path d="M16 0V100"/><path d="M32 0V100"/><path d="M48 0V100"/><path d="M64 0V100"/><path d="M80 0V100"/><path d="M96 0V100"/><path d="M112 0V100"/><path d="M128 0V100"/><path d="M144 0V100"/><path d="M0 18H160"/><path d="M0 34H160"/><path d="M0 50H160"/><path d="M0 66H160"/><path d="M0 82H160"/></g><circle cx="80" cy="50" r="40" fill="none" stroke="#3ddc97" stroke-width="2.5"/></svg>
+      </figure>
+    </section>
+    <h2>How to do it</h2>
+    <ol class="steps">
+      <li>Start, in fullscreen if possible.</li>
+      <li>Check that the circle is round.</li>
+      <li>Check that the grid cells are square.</li>
+      <li>Look for the green border on all four sides.</li>
+    </ol>
+    <h2 id="signs">What to look for</h2>
+    <ul class="examples">
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Round circle and square grid"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid meet"><rect x="0" y="0" width="160" height="90" fill="#000"/><g stroke="#fff" stroke-width=".7"><path d="M8 5V85"/><path d="M24 5V85"/><path d="M40 5V85"/><path d="M56 5V85"/><path d="M72 5V85"/><path d="M88 5V85"/><path d="M104 5V85"/><path d="M120 5V85"/><path d="M136 5V85"/><path d="M152 5V85"/><path d="M8 5H152"/><path d="M8 21H152"/><path d="M8 37H152"/><path d="M8 53H152"/><path d="M8 69H152"/><path d="M8 85H152"/></g><ellipse cx="80" cy="45" rx="34" ry="34" fill="none" stroke="#fff" stroke-width="2"/><path d="M2 2H158V88H2Z" fill="none" stroke="#3ddc97" stroke-width="3"/></svg></div>
+        <small>Simulated example</small>
+        <strong>Round circle and square grid</strong>
+        <span>Good.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: An oval or stretched squares"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid meet"><rect x="0" y="0" width="160" height="90" fill="#000"/><g stroke="#fff" stroke-width=".7"><path d="M8 5V85"/><path d="M32 5V85"/><path d="M56 5V85"/><path d="M80 5V85"/><path d="M104 5V85"/><path d="M128 5V85"/><path d="M152 5V85"/><path d="M8 5H152"/><path d="M8 21H152"/><path d="M8 37H152"/><path d="M8 53H152"/><path d="M8 69H152"/><path d="M8 85H152"/></g><ellipse cx="80" cy="45" rx="51" ry="34" fill="none" stroke="#fff" stroke-width="2"/><path d="M2 2H158V88H2Z" fill="none" stroke="#3ddc97" stroke-width="3"/></svg></div>
+        <small>Simulated example</small>
+        <strong>An oval or stretched squares</strong>
+        <span>Use the native resolution and the right aspect setting.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: A missing green border"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid meet"><rect x="0" y="0" width="160" height="90" fill="#000"/><g stroke="#fff" stroke-width=".7"><path d="M8 5V85"/><path d="M24 5V85"/><path d="M40 5V85"/><path d="M56 5V85"/><path d="M72 5V85"/><path d="M88 5V85"/><path d="M104 5V85"/><path d="M120 5V85"/><path d="M136 5V85"/><path d="M152 5V85"/><path d="M8 5H152"/><path d="M8 21H152"/><path d="M8 37H152"/><path d="M8 53H152"/><path d="M8 69H152"/><path d="M8 85H152"/></g><ellipse cx="80" cy="45" rx="40" ry="40" fill="none" stroke="#fff" stroke-width="2"/><path d="M2 2H158" fill="none" stroke="#3ddc97" stroke-width="3"/></svg></div>
+        <small>Simulated example</small>
+        <strong>A missing green border</strong>
+        <span>The image is cut off: turn off overscan.</span>
+      </li>
+    </ul>
+    <section class="shortcuts">
+      <h2>Keyboard shortcuts</h2>
+      <ul class="keys">
+        <li data-group="fullscreen"><kbd>F</kbd> fullscreen</li>
+        <li><kbd>H</kbd> hide the bar</li>
+        <li><kbd>Esc</kbd> close the test</li>
+      </ul>
+    </section>
+    <h2>Common questions</h2>
+    <details>
+      <summary>Why is my image stretched?</summary>
+      <p>Usually the resolution is not the native one of the panel.</p>
+    </details>
+    <nav class="pager">
+      <a class="button" href="../black-white-level-test/">← Previous test: Black and white levels</a>
+      <a class="button" href="../">All tests</a>
+      <a class="button" href="../text-sharpness-test/">Next test: Text sharpness →</a>
+    </nav>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+  <section id="stage" tabindex="-1" hidden>
+    <canvas id="screen" role="img" aria-label="Monitor Geometry and Aspect Ratio Test"></canvas>
+    <div id="bar">
+      <span id="status" aria-live="polite"></span>
+      <span class="buttons">
+        <button type="button" data-action="fullscreen">Fullscreen</button>
+        <button type="button" data-action="close">Close</button>
+      </span>
+      <small id="keys"><span data-group="fullscreen">F fullscreen</span><span>H hide the bar</span><span>Esc close the test</span></small>
+    </div>
+  </section>
+  <script src="../motion.js"></script>
+  <script src="../stage.js"></script>
+  <script src="../summary.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teste Ghost: Ghosting e Overdrive do Monitor | Monitor Test</title>
+  <meta name="description" content="Siga a Lira com os olhos e procure um rastro. Siga a personagem com os olhos e compare o borrão na frente e atrás dela, nas faixas preta, cinza e branca. Se o monitor tiver Overdrive, mude o nível e compare.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/pt-br/teste-ghosting/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/ghosting-test/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/teste-ghosting/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/ghosting-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Teste Ghost: Ghosting e Overdrive do Monitor | Monitor Test">
+  <meta property="og:description" content="Siga a Lira com os olhos e procure um rastro. Siga a personagem com os olhos e compare o borrão na frente e atrás dela, nas faixas preta, cinza e branca. Se o monitor tiver Overdrive, mude o nível e compare.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/pt-br/teste-ghosting/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"Qual nível de Overdrive usar?","acceptedAnswer":{"@type":"Answer","text":"O mais baixo em que o rastro deixa de incomodar, sem contorno claro. O melhor nível pode mudar com a taxa de atualização, então teste na que você usa."}},{"@type":"Question","name":"Minha tela não tem Overdrive. É problema?","acceptedAnswer":{"@type":"Answer","text":"Não. Muitos notebooks, celulares e TVs não oferecem, e os pixels de OLED são rápidos o bastante para não precisar. O ajuste também pode ter outro nome, como Tempo de Resposta."}},{"@type":"Question","name":"Overdrive estraga o monitor?","acceptedAnswer":{"@type":"Answer","text":"É um ajuste normal do monitor. Forte demais só piora a imagem, e dá para voltar."}}]}</script>
+</head>
+<body class="page model" data-root="../../" data-test="ghosting" data-name="Arrasto (ghosting)">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../../pt-br/">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Claro/Escuro</button>
+        <a class="button" id="language" data-language="en" href="../../ghosting-test/">English</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Teste Ghost: Ghosting e Overdrive do Monitor</h1>
+        <p class="lead">Siga a <a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a> com os olhos e procure um rastro.</p>
+        <p class="actions">
+          <button type="button" class="primary" data-start="full">▶ Começar em tela cheia</button>
+          <button type="button" data-start="window">Começar o teste</button>
+        </p>
+        <p class="note">Com mais de um monitor, a taxa mostrada pode ser de outra tela. Confira nas configurações do sistema.</p>
+      </div>
+      <figure class="preview" aria-label="Prévia">
+        <div class="lane black"><img class="walker" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"></div>
+        <div class="lane gray"><img class="walker" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"></div>
+        <div class="lane white"><img class="walker" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"></div>
+        <button type="button" id="pause" data-pause="Pausar" data-play="Continuar">Pausar</button>
+      </figure>
+    </section>
+    <h2>Como fazer</h2>
+    <ol class="steps">
+      <li>Comece, de preferência em tela cheia.</li>
+      <li>Siga a Lira com os olhos nas três faixas.</li>
+      <li>Compare o borrão na frente e atrás dela.</li>
+      <li>Se o monitor tiver Overdrive, mude o nível e compare.</li>
+    </ol>
+    <h2 id="signs">O que observar</h2>
+    <ul class="examples">
+      <li>
+        <div class="sample clean" role="img" aria-label="Exemplo simulado: Limpo, ou borrão igual na frente e atrás"><img class="body" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"></div>
+        <small>Exemplo simulado</small>
+        <strong>Limpo, ou borrão igual na frente e atrás</strong>
+        <span>Normal. O borrão igual vem da taxa de atualização: é forte a 60 Hz mesmo numa tela perfeita, e o Overdrive não tira.</span>
+      </li>
+      <li>
+        <div class="sample smear" role="img" aria-label="Exemplo simulado: Um rastro só atrás dela"><img class="trail far" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"><img class="trail near" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"><img class="body" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"></div>
+        <small>Exemplo simulado</small>
+        <strong>Um rastro só atrás dela</strong>
+        <span>Pixels lentos. Se o monitor tiver Overdrive, suba um nível.</span>
+      </li>
+      <li>
+        <div class="sample halo" role="img" aria-label="Exemplo simulado: Um contorno claro ou de cor estranha"><img class="trail far" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"><img class="trail near" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"><img class="body" src="../../assets/lira-thumb.webp" alt="" width="256" height="256"></div>
+        <small>Exemplo simulado</small>
+        <strong>Um contorno claro ou de cor estranha</strong>
+        <span>Overshoot: o Overdrive está forte demais. Baixe um nível.</span>
+      </li>
+    </ul>
+    <section class="shortcuts">
+      <h2>Atalhos do teclado</h2>
+      <ul class="keys">
+        <li><kbd>▲ ▼</kbd> velocidade</li>
+        <li data-group="fullscreen"><kbd>F</kbd> tela cheia</li>
+        <li><kbd>H</kbd> esconde a barra</li>
+        <li><kbd>Esc</kbd> fecha o teste</li>
+      </ul>
+    </section>
+    <h2>Perguntas comuns</h2>
+    <details>
+      <summary>Qual nível de Overdrive usar?</summary>
+      <p>O mais baixo em que o rastro deixa de incomodar, sem contorno claro. O melhor nível pode mudar com a taxa de atualização, então teste na que você usa.</p>
+    </details>
+    <details>
+      <summary>Minha tela não tem Overdrive. É problema?</summary>
+      <p>Não. Muitos notebooks, celulares e TVs não oferecem, e os pixels de OLED são rápidos o bastante para não precisar. O ajuste também pode ter outro nome, como Tempo de Resposta.</p>
+    </details>
+    <details>
+      <summary>Overdrive estraga o monitor?</summary>
+      <p>É um ajuste normal do monitor. Forte demais só piora a imagem, e dá para voltar.</p>
+    </details>
+    <nav class="pager">
+      <a class="button" href="../teste-pixel-morto/">← Teste anterior: Pixel morto</a>
+      <a class="button" href="../../pt-br/">Todos os testes</a>
+      <a class="button" href="../teste-degrade/">Próximo teste: Degradês →</a>
+    </nav>
+    <aside class="promo">
+      <p>A <a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, a personagem do teste de ghosting, é a protagonista do Farol VII, um jogo narrativo 2D em desenvolvimento.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Conhecer o Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, sua arte e Farol VII © Fabri. Todos os direitos reservados. · <a href="../../pt-br/privacidade/">Política de privacidade</a></footer>
+  </main>
+  <section id="stage" tabindex="-1" hidden>
+    <canvas id="screen" role="img" aria-label="Teste Ghost: Ghosting e Overdrive do Monitor"></canvas>
+    <div id="bar">
+      <span id="status" aria-live="polite"></span>
+      <span class="buttons">
+        <span class="buttons" data-group="speed">
+          <span>Velocidade</span>
+          <button type="button" data-action="faster" aria-label="Mais rápido">▲</button>
+          <button type="button" data-action="slower" aria-label="Mais devagar">▼</button>
+        </span>
+        <button type="button" data-action="fullscreen">Tela cheia</button>
+        <button type="button" data-action="close">Fechar</button>
+      </span>
+      <small id="keys"><span data-group="speed">▲ ▼ velocidade</span><span data-group="fullscreen">F tela cheia</span><span>H esconde a barra</span><span>Esc fecha o teste</span></small>
+    </div>
+  </section>
+  <script src="../../motion.js"></script>
+  <script src="../../stage.js"></script>
+  <script src="../../summary.js"></script>
+  <script src="../../app.js"></script>
+</body>
+</html>

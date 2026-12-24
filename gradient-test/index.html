@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color Gradient and Banding Test | Monitor Test</title>
+  <meta name="description" content="Smooth ramps. Look for bands or color jumps. Look along each ramp from black to full color, at your normal viewing distance.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/gradient-test/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/gradient-test/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/teste-degrade/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/gradient-test/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Color Gradient and Banding Test | Monitor Test">
+  <meta property="og:description" content="Smooth ramps. Look for bands or color jumps. Look along each ramp from black to full color, at your normal viewing distance.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/gradient-test/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What causes banding?","acceptedAnswer":{"@type":"Answer","text":"Low color depth, strong contrast settings or a color profile that squeezes the range."}}]}</script>
+</head>
+<body class="page model" data-root="../" data-test="gradients" data-name="Gradients">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../">Monitor Test</a>
+      <nav>
+        <button type="button" id="theme">Light/Dark</button>
+        <a class="button" id="language" data-language="pt" href="../pt-br/teste-degrade/">Português</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div>
+        <h1>Color Gradient and Banding Test</h1>
+        <p class="lead">Smooth ramps. Look for bands or color jumps.</p>
+        <p class="actions">
+          <button type="button" class="primary" data-start="full">▶ Start in fullscreen</button>
+          <button type="button" data-start="window">Start the test</button>
+        </p>
+      </div>
+      <figure class="preview" aria-label="Preview"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="ramp"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="160" height="100" fill="url(#ramp)"/></svg>
+      </figure>
+    </section>
+    <h2>How to do it</h2>
+    <ol class="steps">
+      <li>Use your usual picture mode.</li>
+      <li>Start, in fullscreen if possible.</li>
+      <li>Follow each ramp from black to full color.</li>
+      <li>Look for steps and tints.</li>
+    </ol>
+    <h2 id="signs">What to look for</h2>
+    <ul class="examples">
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Smooth transitions"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="ex-smooth"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="160" height="90" fill="url(#ex-smooth)"/></svg></div>
+        <small>Simulated example</small>
+        <strong>Smooth transitions</strong>
+        <span>Good.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: Visible stripes"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><rect x="0" y="0" width="27" height="90" fill="rgb(0,0,0)"/><rect x="26.7" y="0" width="27" height="90" fill="rgb(51,51,51)"/><rect x="53.4" y="0" width="27" height="90" fill="rgb(102,102,102)"/><rect x="80.1" y="0" width="27" height="90" fill="rgb(153,153,153)"/><rect x="106.8" y="0" width="27" height="90" fill="rgb(204,204,204)"/><rect x="133.5" y="0" width="27" height="90" fill="rgb(255,255,255)"/></svg></div>
+        <small>Simulated example</small>
+        <strong>Visible stripes</strong>
+        <span>Banding. Try the standard picture mode and check the color depth in your graphics settings.</span>
+      </li>
+      <li>
+        <div class="sample drawing" role="img" aria-label="Simulated example: A color tint in the gray ramp"><svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="ex-tint"><stop offset="0" stop-color="#140a00"/><stop offset="1" stop-color="#ffd9b0"/></linearGradient></defs><rect x="0" y="0" width="160" height="90" fill="url(#ex-tint)"/></svg></div>
+        <small>Simulated example</small>
+        <strong>A color tint in the gray ramp</strong>
+        <span>Adjust the color temperature.</span>
+      </li>
+    </ul>
+    <section class="shortcuts">
+      <h2>Keyboard shortcuts</h2>
+      <ul class="keys">
+        <li data-group="fullscreen"><kbd>F</kbd> fullscreen</li>
+        <li><kbd>H</kbd> hide the bar</li>
+        <li><kbd>Esc</kbd> close the test</li>
+      </ul>
+    </section>
+    <h2>Common questions</h2>
+    <details>
+      <summary>What causes banding?</summary>
+      <p>Low color depth, strong contrast settings or a color profile that squeezes the range.</p>
+    </details>
+    <nav class="pager">
+      <a class="button" href="../ghosting-test/">← Previous test: Ghosting</a>
+      <a class="button" href="../">All tests</a>
+      <a class="button" href="../black-white-level-test/">Next test: Black and white levels →</a>
+    </nav>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="../privacy/">Privacy policy</a></footer>
+  </main>
+  <section id="stage" tabindex="-1" hidden>
+    <canvas id="screen" role="img" aria-label="Color Gradient and Banding Test"></canvas>
+    <div id="bar">
+      <span id="status" aria-live="polite"></span>
+      <span class="buttons">
+        <button type="button" data-action="fullscreen">Fullscreen</button>
+        <button type="button" data-action="close">Close</button>
+      </span>
+      <small id="keys"><span data-group="fullscreen">F fullscreen</span><span>H hide the bar</span><span>Esc close the test</span></small>
+    </div>
+  </section>
+  <script src="../motion.js"></script>
+  <script src="../stage.js"></script>
+  <script src="../summary.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
