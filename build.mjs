@@ -160,7 +160,7 @@ function page({ code, test, checkup, privacy, path }) {
       <p>${linkLira(ui.promo)}</p>
       <a class="button" href="${FAROL}" target="_blank" rel="noopener">${ui.promoLink} ↗</a>
     </aside>
-    <footer>${linkLira(ui.rights)} · <a href="${up}${ui.path}${ui.privacy.slug}/">${ui.privacy.link}</a></footer>
+    <footer><a href="https://iamfabri.com/${ui.path}">← iamfabri.com</a> · ${linkLira(ui.rights)} · <a href="${up}${ui.path}${ui.privacy.slug}/">${ui.privacy.link}</a></footer>
   </main>${stage}
   <script src="${up}motion.js"></script>
   <script src="${up}stage.js"></script>
