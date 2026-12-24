@@ -5,7 +5,7 @@ import { THUMBS } from "./thumbs.mjs";
 
 const escape = text => text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
 
-export function modelBody({ ui, code, test, home, up, linkLira }) {
+export function modelBody({ ui, code, test, home, up, linkLira, ad = "" }) {
   const t = test[code];
   const index = TESTS.indexOf(test);
   const near = offset => TESTS[(index + offset + TESTS.length) % TESTS.length][code];
@@ -46,7 +46,7 @@ export function modelBody({ ui, code, test, home, up, linkLira }) {
         <strong>${sign}</strong>
         <span>${meaning}</span>
       </li>`).join("")}
-    </ul>
+    </ul>${ad}
     <section class="shortcuts">
       <h2>${ui.shortcuts}</h2>
       <ul class="keys">${keys.map(([key, action, group]) => `

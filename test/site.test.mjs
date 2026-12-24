@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readFileSync } from "node:fs";
 import motion from "../motion.js";
+import { ADS } from "../src/ads.mjs";
 import { TESTS, UI } from "../src/content.mjs";
 import stageRules from "../stage.js";
 import { sampleCount } from "../src/examples.mjs";
@@ -46,6 +47,18 @@ test("English and Portuguese have the same texts", () => {
 });
 
 const read = path => readFileSync(new URL(`../${path}index.html`, import.meta.url), "utf8");
+
+test("checkup and privacy pages never carry ads", () => {
+  for (const path of ["full-checkup/", "privacy/", "pt-br/checkup-completo/", "pt-br/privacidade/"]) {
+    assert.doesNotMatch(read(path), /ads\.js|class="ad"|id="adblock"|data-ads/, path);
+  }
+});
+
+test("with ads switched off no page carries ad code", { skip: ADS.on }, () => {
+  for (const path of ["", "ghosting-test/", "pt-br/", "pt-br/teste-ghosting/"]) {
+    assert.doesNotMatch(read(path), /ads\.js|class="ad"|id="adblock"|data-ads|googlesyndication/, path);
+  }
+});
 
 test("no step is calculated before the rate is known", () => {
   assert.equal(motionStep(960, 0), null);

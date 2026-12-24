@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { BASE, TESTS, UI } from "./src/content.mjs";
 import { THUMBS } from "./src/thumbs.mjs";
 import { modelBody } from "./src/model.mjs";
-import { CONTACT, OWNER } from "./src/site.mjs";
+import { ADS, CONTACT, OWNER } from "./src/ads.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const escape = text => text.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
@@ -48,11 +48,20 @@ function stageHtml(ui, label, { pages, speed, checkup }) {
   </section>`;
 }
 
+// Reserved space for one ad; empty string while ads are off.
+const adSlot = ui => ADS.on ? `
+    <div class="ad">
+      <span>${ui.adLabel}</span>${ADS.client && ADS.slot ? `
+      <ins class="adsbygoogle" data-ad-client="${ADS.client}" data-ad-slot="${ADS.slot}" data-ad-format="auto" data-full-width-responsive="true"></ins>` : ""}
+    </div>` : "";
+
 function privacyBody(ui, home) {
   const text = ui.privacy;
+  const sections = text.sections.map(([heading, body], i) => [heading, ADS.on && i === 2 ? text.noCookiesWithAds : body])
+    .concat(ADS.on ? text.adSections : []);
   return `
     <h1>${text.title}</h1>
-    <p class="note">${text.updated}</p>${text.sections.map(([heading, body]) => `
+    <p class="note">${text.updated}</p>${sections.map(([heading, body]) => `
     <h2>${heading}</h2>
     <p>${body}</p>`).join("")}
     <h2>${text.contact}</h2>
@@ -93,7 +102,9 @@ function page({ code, test, checkup, privacy, path }) {
     <p><a href="${home}">← ${ui.all}</a></p>
     <script type="application/json" id="checkup">${JSON.stringify({ tests: TESTS.map(t => ({ id: t.id, name: t[code].name, look: t[code].summary, url: `../${t[code].slug}/#signs` })), results: ui.checkup.results })}</script>`;
 
-  const body = privacy ? privacyBody(ui, home) : checkup ? checkupBody : test ? modelBody({ ui, code, test, home, up, linkLira }) : `
+  // Ads go on the home and the explanation pages only, never on the checkup, the privacy page or a test screen.
+  const ads = ADS.on && !checkup && !privacy;
+  const body = privacy ? privacyBody(ui, home) : checkup ? checkupBody : test ? modelBody({ ui, code, test, home, up, linkLira, ad: adSlot(ui) }) : `
     <h1>${ui.heading}</h1>
     <p>${ui.intro}</p>
     <p class="actions"><a class="button primary" href="${ui.checkup.slug}/">▶ ${ui.checkup.button}</a></p>
@@ -105,7 +116,7 @@ function page({ code, test, checkup, privacy, path }) {
     <p class="note">${ui.reported}<br>${ui.otherScreen}</p>
     <ul id="tests">${TESTS.map(t => `
       <li><a href="${t[code].slug}/">${THUMBS[t.id].replaceAll("__ROOT__", up)}<strong>${t[code].name}</strong><span>${t[code].tag}</span></a></li>`).join("")}
-    </ul>`;
+    </ul>${adSlot(ui)}`;
 
   const stage = checkup ? stageHtml(ui, ui.checkup.title, { pages: true, speed: true, checkup: true })
     : test ? stageHtml(ui, test[code].title, { pages: test.pages > 1, speed: test.animated }) : "";
@@ -132,8 +143,12 @@ function page({ code, test, checkup, privacy, path }) {
   <link rel="stylesheet" href="${up}style.css">
   <script type="application/ld+json">${JSON.stringify(data)}</script>
 </head>
-<body class="${test ? "page model" : checkup || privacy ? "page" : "home"}" data-root="${up}"${checkup ? ` data-test="checkup"` : test ? ` data-test="${test.id}" data-name="${escape(test[code].name)}"` : ""}>
-  <main id="menu">
+<body class="${test ? "page model" : checkup || privacy ? "page" : "home"}" data-root="${up}"${ads && ADS.script ? ` data-ads="${escape(ADS.script)}"` : ""}${checkup ? ` data-test="checkup"` : test ? ` data-test="${test.id}" data-name="${escape(test[code].name)}"` : ""}>
+  <main id="menu">${ads ? `
+    <aside id="adblock" hidden>
+      <p>${ui.adblock}</p>
+      <button type="button">${ui.dismiss}</button>
+    </aside>` : ""}
     <header>
       <a class="brand" href="${home}">Monitor Test</a>
       <nav>
@@ -150,7 +165,8 @@ function page({ code, test, checkup, privacy, path }) {
   <script src="${up}motion.js"></script>
   <script src="${up}stage.js"></script>
   <script src="${up}summary.js"></script>
-  <script src="${up}app.js"></script>
+  <script src="${up}app.js"></script>${ads ? `
+  <script src="${up}ads.js"></script>` : ""}
 </body>
 </html>
 `;
@@ -173,5 +189,5 @@ writeFileSync(join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 ${paths.map(path => `  <url><loc>${BASE}${path}</loc></url>`).join("\n")}
 </urlset>
 `);
-if (!OWNER || !CONTACT) console.warn("Before publishing: fill in OWNER and CONTACT in src/site.mjs");
+if (!OWNER || !CONTACT) console.warn("Before publishing: fill in OWNER and CONTACT in src/ads.mjs");
 console.log(`${paths.length} pages generated`);

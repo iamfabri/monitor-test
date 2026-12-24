@@ -175,4 +175,10 @@ details p { margin: 0.5rem 0 0; }
 .sample svg { display: block; width: 100%; height: 100%; background: #000; }
 /* No keyboard on touch screens. */
 @media (hover: none) and (pointer: coarse) { .shortcuts { display: none; } }
+/* Ads: fixed reserved height so nothing jumps, with room around them to avoid accidental clicks. */
+.ad { min-height: 280px; margin: 2.5rem 0; text-align: center; }
+.ad > span { display: block; margin-bottom: 0.4rem; color: var(--soft); font-size: 0.7rem; text-transform: uppercase; }
+.ad ins { display: block; }
+#adblock { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.75rem; padding: 0.6rem 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--card); font-size: 0.85rem; }
+#adblock p { margin: 0; }
 footer a { color: var(--accent); }
