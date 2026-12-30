@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Monitor Test</title>
+  <meta name="description" content="Found a bug or a mistake? Tell me, and I will fix it as soon as I can. Say which test it is on and what looks wrong.">
+  <link rel="canonical" href="https://iamfabri.com/monitor-test/contact/">
+  <link rel="alternate" hreflang="en" href="https://iamfabri.com/monitor-test/contact/">
+  <link rel="alternate" hreflang="pt-BR" href="https://iamfabri.com/monitor-test/pt-br/contato/">
+  <link rel="alternate" hreflang="x-default" href="https://iamfabri.com/monitor-test/contact/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Monitor Test">
+  <meta property="og:description" content="Found a bug or a mistake? Tell me, and I will fix it as soon as I can. Say which test it is on and what looks wrong.">
+  <meta property="og:url" content="https://iamfabri.com/monitor-test/contact/">
+  <meta property="og:image" content="https://iamfabri.com/monitor-test/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Online Monitor Test","url":"https://iamfabri.com/monitor-test/contact/","description":"Found a bug or a mistake? Tell me, and I will fix it as soon as I can. Say which test it is on and what looks wrong.","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":0}}</script>
+</head>
+<body class="page" data-root="../">
+  <main id="menu">
+    <header>
+      <a class="brand" href="../">Monitor Test</a>
+      <nav>
+        <a class="button" id="language" data-language="pt" lang="pt-BR" hreflang="pt-BR" href="../pt-br/contato/">Português</a>
+        <button type="button" id="theme" aria-label="Light/Dark" title="Light/Dark"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"></path></svg></button>
+      </nav>
+    </header>
+    <h1>Contact</h1>
+    <p>This site is always being reviewed and updated.</p>
+    <h2>Found a bug or a mistake?</h2>
+    <p>Tell me, and I will fix it as soon as I can. Say which test it is on and what looks wrong.</p>
+    <p>Questions and suggestions are welcome too.</p>
+    <p class="actions"><a href="mailto:contato.iamfabri@gmail.com">contato.iamfabri@gmail.com</a> <button type="button" id="copy-mail" data-mail="contato.iamfabri@gmail.com" data-done="Copied!" aria-live="polite" hidden>Copy</button></p>
+    <p><a href="../">← All tests</a></p>
+    <script>
+      const button = document.getElementById("copy-mail");
+      if (navigator.clipboard) {
+        const label = button.textContent;
+        button.hidden = false;
+        button.addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(button.dataset.mail);
+            button.textContent = button.dataset.done;
+            setTimeout(() => (button.textContent = label), 2000);
+          } catch {}
+        });
+      }
+    </script>
+    <aside class="promo">
+      <p><a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, the character in the ghosting test, is the protagonist of Farol VII, a narrative 2D game in development.</p>
+      <a class="button" href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Discover Farol VII ↗</a>
+    </aside>
+    <footer><a href="https://iamfabri.com/">← iamfabri.com</a> · <a href="https://iamfabri.com/farol7/" target="_blank" rel="noopener">Lira</a>, her artwork and Farol VII © Fabri. All rights reserved. · <a href="../privacy/">Privacy policy</a> · <a href="../contact/">Contact</a></footer>
+  </main>
+  <script src="../motion.js"></script>
+  <script src="../stage.js"></script>
+  <script src="../summary.js"></script>
+  <script src="../app.js"></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0e0088aa34c24d6bae50ff8787f3a145"}'></script>
+</body>
+</html>
